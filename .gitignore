@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Dependencies / build output (adjust once stack is chosen — see SPEC.md §17)
+node_modules/
+dist/
+build/
+*.log
+
+# Local saves / playtest data
+saves/
+*.save
